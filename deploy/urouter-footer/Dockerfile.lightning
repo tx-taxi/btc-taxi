@@ -1,6 +1,7 @@
 # Footer assets only. The root Dockerfile remains the normal full build.
 FROM arhvwdlmauvkt0irck4wvwsa:a0c8265353eaacacdf17586db67c8b23469da850
 USER root
+COPY lightning/server.cjs /app/lightning/server.cjs
 COPY frontend/src/resources/urouter-footer.js /app/frontend/dist/lightning/browser/resources/urouter-footer.js
 COPY frontend/src/resources/urouter/ /app/frontend/dist/lightning/browser/resources/urouter/
 COPY deploy/urouter-footer/patch.cjs /tmp/patch-urouter-footer.cjs
