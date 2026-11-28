@@ -1,5 +1,5 @@
 # Footer assets only. The root Dockerfile remains the normal full build.
-FROM pokbpovco5phjc8qbdg13erj:a0c8265353eaacacdf17586db67c8b23469da850
+FROM pokbpovco5phjc8qbdg13erj:8412d441f51e4a996eb4cd0ef77330d9d4b1098a
 USER root
 COPY frontend/src/resources/urouter-footer.js /usr/share/nginx/html/resources/urouter-footer.js
 COPY frontend/src/resources/urouter/ /usr/share/nginx/html/resources/urouter/
