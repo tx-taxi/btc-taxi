@@ -1,9 +1,8 @@
 # Footer assets only. The root Dockerfile remains the normal full build.
-FROM arhvwdlmauvkt0irck4wvwsa:a0c8265353eaacacdf17586db67c8b23469da850
+FROM arhvwdlmauvkt0irck4wvwsa:f9c633ec8f9659e6b1874d07a213b2995c8644b7
 USER root
-COPY lightning/server.cjs /app/lightning/server.cjs
 COPY frontend/src/resources/urouter-footer.js /app/frontend/dist/lightning/browser/resources/urouter-footer.js
 COPY frontend/src/resources/urouter/ /app/frontend/dist/lightning/browser/resources/urouter/
 COPY deploy/urouter-footer/patch.cjs /tmp/patch-urouter-footer.cjs
-RUN node /tmp/patch-urouter-footer.cjs /app/frontend/dist/lightning/browser btc 22a4362d9760c10e && rm /tmp/patch-urouter-footer.cjs
+RUN node /tmp/patch-urouter-footer.cjs /app/frontend/dist/lightning/browser btc d8c9b510f63b27b7 && rm /tmp/patch-urouter-footer.cjs
 USER node
